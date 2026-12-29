@@ -385,6 +385,16 @@ h2[id] { scroll-margin-top: calc(var(--anchor-offset, 160px) + 44px); }
   .hero-landing .hero-copy > .tags { order: 8; }
 }
 </style>
+<style>
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.shots figure { margin: 0; position: relative; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 20px; box-shadow: var(--shadow); }
+.shots figcaption { margin-top: 10px; font-size: 15px; text-align: center; }
+.shots + p { margin-top: 18px; text-align: center; }
+.shots .tag { position: absolute; top: 12px; inset-inline-start: 12px; padding: 4px 16px; border-radius: 999px; background: rgba(0, 0, 0, .72); color: #fff; font-weight: 700; font-size: 15px; }
+.shots .tag.ok { background: var(--glow); color: var(--green-deep); }
+@media (max-width: 760px) { .shots { grid-template-columns: 1fr; gap: 16px; } }
+</style>
 <style>html,body{margin:0}</style>
 </head>
 <body>
@@ -420,6 +430,12 @@ h2[id] { scroll-margin-top: calc(var(--anchor-offset, 160px) + 44px); }
     <ul class="proof rise d2"><li>أجهزة فحص وتشخيص حديثة.</li><li>نحدد المشكلة بدقة بدل الاحتمالات.</li><li>تشاهد الفحص بنفسك، وتستلم التقرير بصيغة PDF.</li></ul>
     <ul class="tags rise d4"><li class="hot">التقسيط متاح عبر تابي وتمارا</li><li>المنطقة الصناعية، جيزان</li><li>السبت – الخميس · 9 ص – 8 م</li><li>الجمعة إجازة</li></ul>
   </div></div>
+</section>
+<section class="section" aria-labelledby="shots-title">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">صور حقيقية</span><h2 id="shots-title">مركزنا من الداخل</h2></div>
+    <div class="shots reveal"><figure><img src="/assets/car-on-lift-1040.webp" srcset="/assets/car-on-lift-640.webp 640w, /assets/car-on-lift-1040.webp 1040w" sizes="(max-width: 760px) 92vw, 540px" width="1040" height="585" loading="lazy" decoding="async" alt="فني يعمل تحت سيارة مرفوعة في مركز ليوبارد كار بجيزان"><figcaption>فني تحت سيارة على الرافعة</figcaption></figure><figure><img src="/assets/workshop-lifts-1040.webp" srcset="/assets/workshop-lifts-640.webp 640w, /assets/workshop-lifts-1040.webp 1040w" sizes="(max-width: 760px) 92vw, 540px" width="1040" height="585" loading="lazy" decoding="async" alt="سيارتان على رافعات مركز ليوبارد كار في المنطقة الصناعية بجيزان"><figcaption>سيارات على الرافعات في مركزنا بجيزان</figcaption></figure></div>
+  </div>
 </section>
 <section class="section" aria-labelledby="when-title">
   <div class="wrap">
